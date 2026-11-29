@@ -544,7 +544,7 @@ Run the notebook cells sequentially.
 
 ## 📚 Key Learning Outcomes
 
-This project provides practical exposure to:
+**This project provides practical exposure to:**
 
 - Python programming for machine learning.
 - Healthcare-oriented data analysis.
