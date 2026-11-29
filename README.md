@@ -290,7 +290,7 @@ Outcome
 
 #### K Selection Visualization
 
-The project generates a visualization illustrating:
+**The project generates a visualization illustrating:**
 
 **Number of Neighbors (K) vs. Misclassification Error**
 
