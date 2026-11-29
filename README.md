@@ -259,7 +259,7 @@ Outcome
 
 ## 🤖 Machine Learning Models
 
-The project implements two supervised classification algorithms.
+**The project implements two supervised classification algorithms.**
 
 ### 🔵 1. K-Nearest Neighbors (KNN)
 
