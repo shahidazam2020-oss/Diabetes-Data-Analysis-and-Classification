@@ -520,7 +520,7 @@ Run the notebook cells sequentially.
 
 ## 🤝 Contributing
 
-Contributions and suggestions are welcome.
+**Contributions and suggestions are welcome.**
 
 If you want to improve this project:
 
