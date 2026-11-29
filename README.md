@@ -302,7 +302,7 @@ Outcome
 
 **Support Vector Machine is a supervised learning algorithm used for classification tasks.**
 
-The project implements SVM using Scikit-learn's `SVC` classifier.
+**The project implements SVM using Scikit-learn's `SVC` classifier.**
 
 #### Implementation Workflow
 
