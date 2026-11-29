@@ -263,7 +263,7 @@ Outcome
 
 ### 🔵 1. K-Nearest Neighbors (KNN)
 
-K-Nearest Neighbors is a supervised machine learning algorithm that classifies observations based on the labels of their nearest neighboring data points.
+**K-Nearest Neighbors is a supervised machine learning algorithm that classifies observations based on the labels of their nearest neighboring data points.**
 
 #### Implementation Workflow
 
