@@ -565,7 +565,7 @@ Run the notebook cells sequentially.
 
 This repository is intended for **educational, research, and machine learning experimentation purposes only**.
 
-The implemented models are not validated medical diagnostic systems. Their predictions should not be used to diagnose diabetes, make treatment decisions, or replace professional medical advice.
+**The implemented models are not validated medical diagnostic systems. Their predictions should not be used to diagnose diabetes, make treatment decisions, or replace professional medical advice.**
 
 ---
 
