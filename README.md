@@ -345,7 +345,7 @@ Accuracy = \frac{Correct\ Predictions}{Total\ Predictions}
 
 ### Future Evaluation Metrics
 
-The following metrics can be incorporated to provide a more comprehensive assessment:
+**The following metrics can be incorporated to provide a more comprehensive assessment:**
 
 - Precision
 - Recall
