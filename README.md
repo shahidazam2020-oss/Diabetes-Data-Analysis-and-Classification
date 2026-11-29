@@ -218,7 +218,7 @@ Outcome
 
 **Data preprocessing is an important stage of the project because it prepares the dataset for exploratory analysis and machine learning.**
 
-The notebook includes:
+**The notebook includes:**
 
 - Dataset inspection.
 - Dataset shape and dimensionality analysis.
