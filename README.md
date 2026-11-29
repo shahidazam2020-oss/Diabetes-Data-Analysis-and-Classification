@@ -475,7 +475,7 @@ Run the notebook cells sequentially.
 
 ## ⚠️ Limitations and Future Improvements
 
-The current implementation provides a practical introduction to diabetes classification. However, several improvements could make the project more robust and research-oriented.
+**The current implementation provides a practical introduction to diabetes classification. However, several improvements could make the project more robust and research-oriented.**
 
 ### Current Scope
 
