@@ -324,7 +324,7 @@ Outcome
 
 **Accuracy**
 
-Accuracy measures the proportion of correctly classified observations.
+**Accuracy measures the proportion of correctly classified observations.**
 
 \[
 Accuracy = \frac{Correct\ Predictions}{Total\ Predictions}
