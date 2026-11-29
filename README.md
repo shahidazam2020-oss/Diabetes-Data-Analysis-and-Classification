@@ -337,7 +337,7 @@ Accuracy = \frac{Correct\ Predictions}{Total\ Predictions}
 | 🔵 KNN | Test Accuracy |
 | 🟠 SVM | Test Accuracy |
 
-For KNN, the notebook additionally investigates:
+**For KNN, the notebook additionally investigates:**
 
 - 10-fold cross-validation accuracy.
 - Misclassification error.
