@@ -414,7 +414,7 @@ Diabetes-Data-Analysis-and-Classification/
 
 ### Prerequisites
 
-Make sure you have installed:
+**Make sure you have installed:**
 
 - Python 3.x
 - Jupyter Notebook
