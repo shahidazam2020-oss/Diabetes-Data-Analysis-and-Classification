@@ -355,7 +355,7 @@ Accuracy = \frac{Correct\ Predictions}{Total\ Predictions}
 - Specificity
 - Sensitivity
 
-These are suggested future improvements and should not be interpreted as metrics already implemented in the current notebook.
+**These are suggested future improvements and should not be interpreted as metrics already implemented in the current notebook.**
 
 ---
 
