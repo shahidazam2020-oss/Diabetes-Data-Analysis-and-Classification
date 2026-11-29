@@ -230,7 +230,7 @@ Outcome
 - Categorical-feature inspection.
 - Feature variance analysis.
 
-These operations provide an initial understanding of data quality and feature characteristics.
+**These operations provide an initial understanding of data quality and feature characteristics.**
 
 ---
 
