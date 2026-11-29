@@ -312,7 +312,7 @@ Outcome
 4. Calculate classification accuracy.
 5. Compare its evaluation with the KNN model.
 
-The SVM implementation provides a second machine learning approach for the diabetes classification task.
+**The SVM implementation provides a second machine learning approach for the diabetes classification task.**
 
 ---
 
