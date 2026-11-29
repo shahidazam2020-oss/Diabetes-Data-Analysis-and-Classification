@@ -318,7 +318,7 @@ Outcome
 
 ## 📏 Model Evaluation
 
-Model evaluation is used to assess the classification performance of the implemented algorithms.
+**Model evaluation is used to assess the classification performance of the implemented algorithms.**
 
 ### Primary Evaluation Metric
 
