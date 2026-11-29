@@ -286,7 +286,7 @@ Outcome
 
 **Different K values are investigated to identify an appropriate neighborhood size.**
 
-The selection process is based on the minimum misclassification error.
+**The selection process is based on the minimum misclassification error.**
 
 #### K Selection Visualization
 
