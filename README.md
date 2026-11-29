@@ -522,7 +522,7 @@ Run the notebook cells sequentially.
 
 **Contributions and suggestions are welcome.**
 
-If you want to improve this project:
+**If you want to improve this project:**
 
 1. Fork the repository.
 2. Create a new branch.
