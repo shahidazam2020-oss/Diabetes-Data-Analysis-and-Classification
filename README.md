@@ -611,7 +611,7 @@ I am interested in developing practical solutions through Artificial Intelligenc
 
 ## ⭐ Support This Project
 
-If you find this repository useful for learning, academic work, or machine learning experimentation, consider supporting it.
+**If you find this repository useful for learning, academic work, or machine learning experimentation, consider supporting it.**
 
 - ⭐ Star the repository.
 - 🍴 Fork the project.
