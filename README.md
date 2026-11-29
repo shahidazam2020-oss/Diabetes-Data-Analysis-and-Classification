@@ -236,7 +236,7 @@ Outcome
 
 ## 📈 Exploratory Data Analysis
 
-Exploratory Data Analysis (EDA) is used to understand the structure and distribution of the dataset before applying machine learning algorithms.
+**Exploratory Data Analysis (EDA) is used to understand the structure and distribution of the dataset before applying machine learning algorithms.**
 
 ### Analysis Components
 
