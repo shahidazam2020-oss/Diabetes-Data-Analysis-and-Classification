@@ -284,7 +284,7 @@ Outcome
 
 **10-Fold Cross-Validation**
 
-Different K values are investigated to identify an appropriate neighborhood size.
+**Different K values are investigated to identify an appropriate neighborhood size.**
 
 The selection process is based on the minimum misclassification error.
 
