@@ -458,7 +458,7 @@ Run the notebook cells sequentially.
 
 ## ▶️ Execution Guide
 
-Follow these steps to reproduce the project workflow:
+**Follow these steps to reproduce the project workflow:**
 
 1. Clone or download the repository.
 2. Install the required Python libraries.
