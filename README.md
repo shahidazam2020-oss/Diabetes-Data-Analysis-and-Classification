@@ -620,7 +620,7 @@ I am interested in developing practical solutions through Artificial Intelligenc
 - 🤝 Contribute improvements.
 - 📢 Share it with other developers and researchers.
 
-Your support encourages continuous learning, collaboration, and improvement.
+**Your support encourages continuous learning, collaboration, and improvement.**
 
 ---
 
