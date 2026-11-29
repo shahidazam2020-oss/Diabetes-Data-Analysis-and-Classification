@@ -294,7 +294,7 @@ Outcome
 
 **Number of Neighbors (K) vs. Misclassification Error**
 
-This helps examine how different neighborhood sizes influence KNN classification performance.
+**This helps examine how different neighborhood sizes influence KNN classification performance.**
 
 ---
 
