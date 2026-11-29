@@ -280,7 +280,7 @@ Outcome
 
 #### Cross-Validation
 
-The notebook uses:
+**The notebook uses:**
 
 **10-Fold Cross-Validation**
 
