@@ -1,577 +1,1090 @@
-<div align="center">
-  <a href="https://github.com/shahidazam2020-oss/Diabetes-Data-Analysis-and-Classification/stargazers">
-    <img src="https://img.shields.io/github/stars/shahidazam2020-oss/Diabetes-Data-Analysis-and-Classification?style=social&cacheSeconds=60" alt="GitHub Stars">
-  </a>
-  <a href="https://github.com/shahidazam2020-oss/Diabetes-Data-Analysis-and-Classification/forks">
-    <img src="https://img.shields.io/github/forks/shahidazam2020-oss/Diabetes-Data-Analysis-and-Classification?style=social&cacheSeconds=60" alt="GitHub Forks">
-  </a>
-  <a href="https://github.com/shahidazam2020-oss/Diabetes-Data-Analysis-and-Classification/commits">
-    <img src="https://img.shields.io/github/last-commit/shahidazam2020-oss/Diabetes-Data-Analysis-and-Classification?style=flat-square" alt="Last Commit">
-  </a>
-</div>
+<!-- ====================================================== -->
+<!--                    ANIMATED HEADER                      -->
+<!-- ====================================================== -->
 
----
 <div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0072FF,100:00C6FF&height=230&section=header&text=Diabetes%20Data%20Analysis&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Exploratory%20Analysis%20%7C%20Machine%20Learning%20%7C%20Classification&descAlignY=60&descSize=15" width="100%"/>
 
 # 🩺 Diabetes Data Analysis & Classification
 
-### Exploratory Data Analysis | Machine Learning | Healthcare Analytics
+### An Exploratory Data Analysis and Machine Learning Project Using Python
 
-**A Python-Based Machine Learning Project for Diabetes Data Analysis and Classification**
+<p>
+<img src="https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white">
+<img src="https://img.shields.io/badge/Machine%20Learning-Classification-8A2BE2?style=for-the-badge">
+<img src="https://img.shields.io/badge/Algorithm-KNN-00A86B?style=for-the-badge">
+<img src="https://img.shields.io/badge/Algorithm-SVM-0072FF?style=for-the-badge">
+<img src="https://img.shields.io/badge/Validation-10--Fold%20CV-orange?style=for-the-badge">
+</p>
 
-**Transforming healthcare data into meaningful insights through data preprocessing, visualization, and supervised machine learning.**
+<p>
+<img src="https://img.shields.io/github/stars/shahidazam2020-oss/Diabetes-Data-Analysis-and-Classification?style=flat-square&logo=github&color=yellow" alt="GitHub Stars">
+<img src="https://img.shields.io/github/forks/shahidazam2020-oss/Diabetes-Data-Analysis-and-Classification?style=flat-square&logo=github&color=blue" alt="GitHub Forks">
+<img src="https://img.shields.io/github/last-commit/shahidazam2020-oss/Diabetes-Data-Analysis-and-Classification?style=flat-square&logo=git" alt="Last Commit">
+<img src="https://img.shields.io/github/repo-size/shahidazam2020-oss/Diabetes-Data-Analysis-and-Classification?style=flat-square&logo=github" alt="Repository Size">
+<img src="https://img.shields.io/github/issues/shahidazam2020-oss/Diabetes-Data-Analysis-and-Classification?style=flat-square&logo=github" alt="GitHub Issues">
+</p>
 
-<br>
+<p>
+<strong>Transforming healthcare data into meaningful insights through exploratory analysis, data preprocessing, and supervised machine learning.</strong>
+</p>
 
-[![Python](https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-[![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-orange?style=for-the-badge&logo=jupyter&logoColor=white)](https://jupyter.org/)
-[![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-Machine_Learning-orange?style=for-the-badge&logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
-[![Pandas](https://img.shields.io/badge/Pandas-Data_Analysis-150458?style=for-the-badge&logo=pandas)](https://pandas.pydata.org/)
-[![NumPy](https://img.shields.io/badge/NumPy-Numerical_Computing-013243?style=for-the-badge&logo=numpy)](https://numpy.org/)
-
-
-<br>
-
-[📂 Repository](https://github.com/shahidazam2020-oss/Diabetes-Data-Analysis-and-Classification) •
-[📓 Jupyter Notebook](https://github.com/shahidazam2020-oss/Diabetes-Data-Analysis-and-Classification/blob/master/Diabetes%20Data%20Analysis.ipynb) •
-[👨‍💻 Developer](https://github.com/shahidazam2020-oss)
+<a href="https://github.com/shahidazam2020-oss/Diabetes-Data-Analysis-and-Classification">
+<img src="https://img.shields.io/badge/Explore%20Repository-181717?style=for-the-badge&logo=github&logoColor=white">
+</a>
 
 </div>
 
 ---
 
-## 📌 Table of Contents
+# 📑 Table of Contents
 
-1. [About the Project](#-about-the-project)
-2. [Project Objectives](#-project-objectives)
-3. [Key Features](#-key-features)
-4. [Dataset Description](#-dataset-description)
-5. [Project Workflow](#-project-workflow)
-6. [Data Preprocessing](#-data-preprocessing)
-7. [Exploratory Data Analysis](#-exploratory-data-analysis)
-8. [Machine Learning Models](#-machine-learning-models)
-9. [Model Evaluation](#-model-evaluation)
-10. [Technology Stack](#️-technology-stack)
-11. [Repository Structure](#-repository-structure)
-12. [Installation and Setup](#️-installation-and-setup)
-13. [Execution Guide](#️-execution-guide)
-14. [Limitations and Future Improvements](#-limitations-and-future-improvements)
-15. [Contributing](#-contributing)
-16. [About the Developer](#-about-the-developer)
-17. [Connect With Me](#-connect-with-me)
-
----
-
-## 📖 About the Project
-
-**Diabetes Data Analysis and Classification** is a Python-based machine learning project that explores diabetes-related data using data analysis, visualization, preprocessing, and supervised learning techniques.
-
-**The project uses the Pima Indians Diabetes dataset to investigate relationships between medical attributes and diabetes outcome classifications.**
-
-**It demonstrates a structured machine learning workflow, beginning with dataset inspection and preprocessing, followed by exploratory data analysis, model development, cross-validation, and classification evaluation.**
-
-**Two supervised machine learning algorithms are implemented:**
-
-- 🔵 **K-Nearest Neighbors (KNN)**
-- 🟠 **Support Vector Machine (SVM)**
-
-**An important part of the project is the investigation of different K values using 10-fold cross-validation to identify an optimal neighborhood size based on misclassification error.**
-
-### 🎯 Project Vision
-
-**To demonstrate how Python-based data analysis and machine learning techniques can be applied to healthcare-oriented classification problems while developing practical knowledge of predictive modeling.**
+- [🌟 Project Overview](#-project-overview)
+- [🎯 Project Objectives](#-project-objectives)
+- [✨ Key Features](#-key-features)
+- [📊 Dataset Description](#-dataset-description)
+- [🧹 Data Preprocessing](#-data-preprocessing)
+- [🔍 Exploratory Data Analysis](#-exploratory-data-analysis)
+- [🏗️ Project Architecture](#️-project-architecture)
+- [🔄 Complete Project Workflow](#-complete-project-workflow)
+- [🤖 Machine Learning Models](#-machine-learning-models)
+- [🔵 K-Nearest Neighbors](#-k-nearest-neighbors-knn)
+- [🟠 Support Vector Machine](#-support-vector-machine-svm)
+- [🔄 Cross-Validation and Optimal K](#-cross-validation-and-optimal-k)
+- [📏 Model Evaluation](#-model-evaluation)
+- [📈 Results and Comparison](#-results-and-comparison)
+- [🛠️ Technology Stack](#️-technology-stack)
+- [📊 Project Dashboard](#-project-dashboard)
+- [⚙️ Installation](#️-installation)
+- [🚀 Getting Started](#-getting-started)
+- [📖 Running the Notebook](#-running-the-notebook)
+- [📁 Repository Structure](#-repository-structure)
+- [🧪 Reproducibility](#-reproducibility)
+- [📚 Key Learning Outcomes](#-key-learning-outcomes)
+- [🏥 Potential Applications](#-potential-applications)
+- [⚠️ Limitations](#️-limitations)
+- [🗺️ Future Improvements](#️-future-improvements)
+- [🤝 Contributing](#-contributing)
+- [📜 License](#-license)
+- [👨‍💻 About the Developer](#-about-the-developer)
+- [📬 Connect With Me](#-connect-with-me)
+- [⭐ Support This Project](#-support-this-project)
 
 ---
 
-## 🎯 Project Objectives
+# 🌟 Project Overview
 
-**The main objectives are:**
+The **Diabetes Data Analysis and Classification** project is a Python-based machine learning project that explores healthcare-related data and applies supervised classification algorithms to analyze diabetes outcomes.
 
-- Understand and inspect a healthcare-related dataset.
-- Perform initial data cleaning and preprocessing.
-- Explore numerical and categorical features.
-- Analyze feature distributions and target-variable frequencies.
-- Visualize important characteristics of the dataset.
-- Prepare predictor and target variables.
-- Perform training and testing data separation.
-- Implement K-Nearest Neighbors classification.
-- Apply 10-fold cross-validation.
-- Investigate optimal K selection.
-- Implement Support Vector Machine classification.
-- Evaluate classification performance using accuracy.
+The project uses the Pima Indians Diabetes dataset and demonstrates a complete data analysis and machine learning workflow.
+
+It begins with dataset loading, inspection, and preprocessing, followed by exploratory data analysis, feature examination, and supervised classification.
+
+Two machine learning algorithms are implemented:
+
+1. 🔵 K-Nearest Neighbors (KNN)
+2. 🟠 Support Vector Machine (SVM)
+
+The KNN implementation additionally investigates different neighborhood sizes using 10-fold cross-validation and identifies an optimal K based on misclassification error.
+
+The project provides practical experience in data cleaning, visualization, classification, cross-validation, and model evaluation.
+
+## 📌 Project Highlights
+
+| Component | Description |
+|---|---|
+| 🩺 Domain | Healthcare Data Analysis |
+| 🐍 Programming Language | Python |
+| 📊 Dataset | Pima Indians Diabetes |
+| 🧹 Data Processing | Data Cleaning and Inspection |
+| 🔍 Data Exploration | Exploratory Data Analysis |
+| 🔵 First Classifier | K-Nearest Neighbors |
+| 🟠 Second Classifier | Support Vector Machine |
+| 🔄 Validation | 10-Fold Cross-Validation |
+| 🎯 Model Selection | Optimal K Selection |
+| 📏 Evaluation | Classification Accuracy |
+| 📓 Development | Jupyter Notebook |
+
+## 🎯 Project Purpose
+
+The primary purpose is to demonstrate how machine learning techniques can be applied to healthcare datasets to investigate patterns and classify diabetes-related outcomes.
+
+### What This Project Demonstrates
+
+- Loading and inspecting healthcare data.
+- Identifying numerical and categorical features.
+- Cleaning and preparing datasets.
+- Exploring feature distributions.
+- Understanding target-variable distributions.
+- Splitting data into training and testing sets.
+- Implementing KNN classification.
+- Applying 10-fold cross-validation.
+- Selecting an optimal K value.
+- Implementing SVM classification.
+- Comparing classification accuracy.
 
 ---
 
-## ✨ Key Features
+# 🎯 Project Objectives
+
+The main objectives of this project are:
+
+- 📥 Load and inspect the diabetes dataset.
+- 🧹 Perform basic data preprocessing.
+- 🔍 Identify numerical and categorical features.
+- 📊 Explore dataset distributions.
+- 📈 Analyze the target variable.
+- 🧩 Define predictor and target variables.
+- ✂️ Split data into training and testing sets.
+- 🔎 Investigate different K values for KNN.
+- 🔄 Apply 10-fold cross-validation.
+- 🎯 Determine an optimal K based on misclassification error.
+- 🤖 Train a KNN classification model.
+- 🧠 Train a Support Vector Machine classifier.
+- 📏 Evaluate classification accuracy.
+- 📊 Compare the implemented classification approaches.
+
+---
+
+# ✨ Key Features
 
 | Feature | Description |
 |---|---|
-| 📥 Dataset Loading | Import and inspect the diabetes dataset. |
-| 🧹 Data Cleaning | Missing-value inspection and duplicate handling. |
-| 🔍 Feature Analysis | Examine numerical and categorical attributes. |
-| 📊 Exploratory Analysis | Explore distributions and dataset characteristics. |
-| 📈 Data Visualization | Generate histograms and analytical visualizations. |
-| ✂️ Train-Test Split | Separate training and testing datasets using an 80/20 split. |
-| 🔵 KNN Classification | Implement K-Nearest Neighbors for classification. |
-| 🔄 Cross-Validation | Apply 10-fold cross-validation for KNN evaluation. |
-| 🎯 Optimal K Selection | Investigate K values using misclassification error. |
-| 🟠 SVM Classification | Implement Support Vector Machine classification. |
-| 📏 Model Evaluation | Calculate and compare classification accuracy. |
-| 📓 Jupyter Notebook | Perform the complete workflow in an interactive notebook. |
+| 📥 Dataset Loading | Loads the diabetes CSV dataset using Pandas. |
+| 🔍 Dataset Inspection | Examines dataset shape, columns, and structure. |
+| 🧹 Data Cleaning | Performs missing-value and duplicate inspection and cleaning. |
+| 📊 Exploratory Analysis | Examines distributions and statistical properties. |
+| 📈 Data Visualization | Generates feature histograms and visualizations. |
+| 🎯 Target Analysis | Investigates the distribution of diabetes outcomes. |
+| 🧩 Feature Inspection | Identifies numerical and categorical variables. |
+| ✂️ Train-Test Splitting | Uses an 80/20 data split. |
+| 🔵 KNN Classification | Implements K-Nearest Neighbors. |
+| 🔄 Cross-Validation | Applies 10-fold cross-validation for KNN. |
+| 🎯 Optimal K Selection | Selects K based on misclassification error. |
+| 🟠 SVM Classification | Implements Support Vector Machine classification. |
+| 📏 Accuracy Evaluation | Calculates classification accuracy. |
+| 📉 Error Analysis | Examines misclassification error for different K values. |
+| 📓 Notebook-Based Workflow | Keeps analysis and model implementation in Jupyter Notebook. |
 
 ---
 
-## 📊 Dataset Description
+# 📊 Dataset Description
 
-**The project uses the `diabetes.csv` dataset associated with the Pima Indians Diabetes dataset.**
+The project uses the **Pima Indians Diabetes dataset**, stored in:
 
-**The dataset contains medical and demographic attributes used as input features for classification.**
+`diabetes.csv`
 
-### Dataset Features
+The dataset contains medical and demographic measurements used to classify diabetes-related outcomes.
 
-| Feature | Description |
-|---|---|
-| `Pregnancies` | Number of pregnancies |
-| `Glucose` | Plasma glucose concentration |
-| `BloodPressure` | Diastolic blood pressure measurement |
-| `SkinThickness` | Triceps skin-fold thickness |
-| `Insulin` | Insulin measurement |
-| `BMI` | Body Mass Index |
-| `DiabetesPedigreeFunction` | Diabetes pedigree function |
-| `Age` | Age of the individual |
-| `Outcome` | Diabetes classification target |
+## Dataset Features
 
-### 🎯 Target Variable
+The analysis uses eight predictor variables and one target variable.
+
+| Feature | Description | Type |
+|---|---|---|
+| `Pregnancies` | Number of pregnancies | Numerical |
+| `Glucose` | Plasma glucose concentration | Numerical |
+| `BloodPressure` | Blood pressure measurement | Numerical |
+| `SkinThickness` | Skin-fold thickness | Numerical |
+| `Insulin` | Insulin measurement | Numerical |
+| `BMI` | Body Mass Index | Numerical |
+| `DiabetesPedigreeFunction` | Diabetes pedigree function | Numerical |
+| `Age` | Age of the individual | Numerical |
+| `Outcome` | Diabetes classification label | Target |
+
+## 🎯 Target Variable
+
+The target variable is:
 
 ```python
 Outcome
 ```
 
-**The target variable represents the classification label used by the machine learning models.**
+It represents the classification label used by the machine learning algorithms.
 
-- `0` — Negative class
-- `1` — Positive class
+| Outcome | Meaning |
+|---|---|
+| 0 | Negative diabetes classification |
+| 1 | Positive diabetes classification |
 
-**The dataset is used for educational and machine learning experimentation, not for clinical diagnosis.**
+**Note:** The classification label is used for machine learning experimentation and should not be interpreted as a clinical diagnosis.
 
 ---
 
-## 🔬 Project Workflow
+# 🧹 Data Preprocessing
 
-**The project follows a structured machine learning pipeline:**
+Data preprocessing is an important stage of the machine learning workflow.
 
-```text
-                 ┌─────────────────────────┐
-                 │    Diabetes Dataset     │
-                 │      diabetes.csv       │
-                 └────────────┬────────────┘
-                              │
-                              ▼
-                 ┌─────────────────────────┐
-                 │   Data Preprocessing    │
-                 │                         │
-                 │  • Dataset Inspection   │
-                 │  • Missing Values       │
-                 │  • Duplicate Detection  │
-                 │  • Feature Inspection   │
-                 └────────────┬────────────┘
-                              │
-                              ▼
-                 ┌─────────────────────────┐
-                 │ Exploratory Data        │
-                 │ Analysis (EDA)          │
-                 │                         │
-                 │  • Histograms           │
-                 │  • Feature Distributions│
-                 │  • Outcome Analysis     │
-                 └────────────┬────────────┘
-                              │
-                              ▼
-                 ┌─────────────────────────┐
-                 │   Train-Test Split      │
-                 │       80% / 20%         │
-                 └────────────┬────────────┘
-                              │
-                    ┌─────────┴─────────┐
-                    ▼                   ▼
-          ┌─────────────────┐ ┌─────────────────┐
-          │      KNN        │ │       SVM       │
-          │                 │ │                 │
-          │ 10-Fold CV      │ │ Model Training  │
-          │ Optimal K       │ │ Classification  │
-          │ Predictions     │ │ Predictions     │
-          └────────┬────────┘ └────────┬────────┘
-                   │                   │
-                   └─────────┬─────────┘
-                             ▼
-                 ┌─────────────────────────┐
-                 │    Model Evaluation     │
-                 │                         │
-                 │  • Accuracy             │
-                 │  • KNN/SVM Comparison   │
-                 └─────────────────────────┘
+The project performs initial data-quality operations to prepare the dataset for analysis and classification.
+
+## Preprocessing Operations
+
+| Operation | Purpose |
+|---|---|
+| Dataset Inspection | Understand dataset structure |
+| Shape Analysis | Examine rows and columns |
+| Column Inspection | Identify available variables |
+| Missing-Value Inspection | Identify incomplete records |
+| Missing-Value Removal | Remove missing records as implemented |
+| Duplicate Detection | Identify repeated observations |
+| Duplicate Removal | Remove duplicate rows |
+| Feature Identification | Identify numerical and categorical features |
+| Variance Analysis | Examine variation in numerical features |
+
+## Preprocessing Workflow
+
+```mermaid
+flowchart TD
+    A["📥 Load diabetes.csv"]
+    B["🔍 Inspect Dataset"]
+    C["📐 Examine Shape and Columns"]
+    D["❌ Check Missing Values"]
+    E["♻️ Detect Duplicate Records"]
+    F["🧹 Clean Dataset"]
+    G["🔢 Inspect Feature Types"]
+    H["📊 Prepare Data for Analysis"]
+
+    A --> B
+    B --> C
+    C --> D
+    D --> E
+    E --> F
+    F --> G
+    G --> H
 ```
 
 ---
 
-## 🧹 Data Preprocessing
+# 🔍 Exploratory Data Analysis
 
-**Data preprocessing is an important stage of the project because it prepares the dataset for exploratory analysis and machine learning.**
+Exploratory Data Analysis (EDA) is performed to understand the dataset before applying machine learning algorithms.
 
-**The notebook includes:**
+The project uses Pandas, NumPy, and Matplotlib to inspect and visualize the data.
 
-- Dataset inspection.
-- Dataset shape and dimensionality analysis.
-- Column inspection.
-- Missing-value removal.
-- Duplicate detection.
-- Duplicate-row removal.
-- Numerical-feature identification.
-- Categorical-feature inspection.
-- Feature variance analysis.
+## EDA Components
 
-**These operations provide an initial understanding of data quality and feature characteristics.**
+### 1. Dataset Exploration
+
+- Dataset shape.
+- Column names.
+- Data types.
+- Numerical feature inspection.
+- Dataset dimensionality.
+
+### 2. Feature Distribution Analysis
+
+- Feature histograms.
+- Numerical distributions.
+- Feature variance.
+- Distribution patterns.
+
+### 3. Target Variable Analysis
+
+The `Outcome` variable is examined to understand the distribution of the two classification labels.
+
+### 4. Statistical Inspection
+
+The notebook explores the numerical characteristics of the dataset to understand the available predictor variables.
+
+## EDA Workflow
+
+```mermaid
+flowchart TD
+    A["📊 Prepared Dataset"]
+    B["🔍 Feature Inspection"]
+    C["📈 Distribution Analysis"]
+    D["📉 Histograms"]
+    E["🎯 Outcome Analysis"]
+    F["📐 Variance Analysis"]
+    G["🧠 Analytical Understanding"]
+
+    A --> B
+    B --> C
+    C --> D
+    C --> E
+    C --> F
+    D --> G
+    E --> G
+    F --> G
+```
 
 ---
 
-## 📈 Exploratory Data Analysis
+# 🏗️ Project Architecture
 
-**Exploratory Data Analysis (EDA) is used to understand the structure and distribution of the dataset before applying machine learning algorithms.**
+The project follows a notebook-based analytical architecture.
 
-### Analysis Components
+Its workflow connects dataset preparation, exploratory analysis, model development, and classification evaluation.
 
-| Analysis | Purpose |
+## Main Components
+
+| Component | Responsibility |
 |---|---|
-| Dataset Inspection | Understand dataset structure and dimensions. |
-| Feature Distributions | Examine the distribution of individual variables. |
-| Histograms | Visualize numerical feature distributions. |
-| Outcome Analysis | Investigate the target-variable frequency. |
-| Feature Variance | Examine variation across numerical features. |
-| Data Visualization | Present dataset characteristics graphically. |
+| Dataset | Provides the diabetes data |
+| Data Loading | Imports CSV data into Pandas |
+| Preprocessing | Performs data inspection and cleaning |
+| EDA | Examines distributions and features |
+| Feature Selection | Defines predictors and target |
+| Data Splitting | Separates training and testing data |
+| KNN | Performs nearest-neighbor classification |
+| Cross-Validation | Evaluates candidate K values |
+| SVM | Performs support vector classification |
+| Evaluation | Measures classification accuracy |
 
-### Python Libraries
+## Project Architecture Diagram
 
-- Pandas
-- NumPy
-- Matplotlib
+```mermaid
+flowchart TD
+    A["📊 Diabetes Dataset"]
+    B["🧹 Data Preprocessing"]
+    C["🔍 Exploratory Data Analysis"]
+    D["🧩 Feature and Target Selection"]
+    E["✂️ Train-Test Split"]
+
+    F["🔵 KNN Classification"]
+    G["🟠 SVM Classification"]
+
+    H["🔄 10-Fold Cross-Validation"]
+    I["🎯 Optimal K Selection"]
+    J["📏 Model Evaluation"]
+    K["📈 Accuracy Comparison"]
+
+    A --> B
+    B --> C
+    C --> D
+    D --> E
+
+    E --> F
+    E --> G
+
+    F --> H
+    H --> I
+    I --> J
+
+    G --> J
+    J --> K
+```
 
 ---
 
-## 🤖 Machine Learning Models
+# 🔄 Complete Project Workflow
 
-**The project implements two supervised classification algorithms.**
+The complete project follows these stages:
 
-### 🔵 1. K-Nearest Neighbors (KNN)
+### Stage 1: Data Collection
 
-**K-Nearest Neighbors is a supervised machine learning algorithm that classifies observations based on the labels of their nearest neighboring data points.**
+Load the Pima Indians Diabetes dataset from `diabetes.csv`.
 
-#### Implementation Workflow
+### Stage 2: Data Inspection
 
-1. Separate predictor variables and the target variable.
-2. Split the dataset into training and testing sets.
-3. Investigate different neighborhood sizes (K).
-4. Apply 10-fold cross-validation.
-5. Calculate mean cross-validation accuracy.
-6. Calculate misclassification error.
-7. Identify the optimal K.
-8. Train the KNN classifier.
-9. Generate test predictions.
-10. Calculate classification accuracy.
+Examine the dataset's structure, features, and dimensions.
 
-#### Cross-Validation
+### Stage 3: Data Cleaning
 
-**The notebook uses:**
+Perform missing-value and duplicate inspection and cleaning.
 
-**10-Fold Cross-Validation**
+### Stage 4: Exploratory Analysis
 
-**Different K values are investigated to identify an appropriate neighborhood size.**
+Explore distributions, numerical features, and outcome frequencies.
 
-**The selection process is based on the minimum misclassification error.**
+### Stage 5: Feature and Target Selection
 
-#### K Selection Visualization
+Separate predictor variables from the target variable.
 
-**The project generates a visualization illustrating:**
+### Stage 6: Data Splitting
+
+Divide the dataset into training and testing subsets using an 80/20 split.
+
+### Stage 7: Model Development
+
+Implement KNN and SVM classification.
+
+### Stage 8: Cross-Validation
+
+Evaluate candidate neighborhood sizes for KNN using 10-fold cross-validation.
+
+### Stage 9: Optimal K Selection
+
+Identify the K value associated with minimum misclassification error.
+
+### Stage 10: Model Evaluation
+
+Calculate and compare classification accuracy.
+
+## End-to-End Workflow
+
+```mermaid
+flowchart TD
+    A["📥 Dataset Loading"]
+    B["🧹 Data Preprocessing"]
+    C["📊 Exploratory Data Analysis"]
+    D["🧩 Feature Selection"]
+    E["✂️ 80/20 Train-Test Split"]
+
+    F["🔵 KNN Model"]
+    G["🟠 SVM Model"]
+
+    H["🔄 Cross-Validation"]
+    I["🎯 Optimal K"]
+    J["📏 Accuracy Evaluation"]
+    K["📈 Model Comparison"]
+
+    A --> B
+    B --> C
+    C --> D
+    D --> E
+
+    E --> F
+    E --> G
+
+    F --> H
+    H --> I
+    I --> J
+    G --> J
+    J --> K
+```
+
+---
+
+# 🤖 Machine Learning Models
+
+The project implements two supervised machine learning algorithms.
+
+1. K-Nearest Neighbors (KNN)
+2. Support Vector Machine (SVM)
+
+Both algorithms are used for classification based on the predictor variables and the target outcome.
+
+## Model Comparison
+
+| Property | KNN | SVM |
+|---|---|---|
+| Learning Type | Supervised | Supervised |
+| Task | Classification | Classification |
+| Implementation | Scikit-learn | Scikit-learn |
+| Training | Yes | Yes |
+| Prediction | Yes | Yes |
+| Cross-Validation | 10-Fold for K Selection | Not reported in the documented workflow |
+| Model Evaluation | Accuracy | Accuracy |
+
+---
+
+# 🔵 K-Nearest Neighbors (KNN)
+
+K-Nearest Neighbors is a supervised machine learning algorithm that classifies observations based on the labels of their nearest neighboring data points.
+
+The project uses KNN to classify diabetes-related outcomes.
+
+## KNN Workflow
+
+1. Split the dataset into training and testing sets.
+2. Investigate multiple neighborhood values.
+3. Apply 10-fold cross-validation.
+4. Calculate mean cross-validation accuracy.
+5. Calculate misclassification error.
+6. Identify the optimal K value.
+7. Train the KNN classifier.
+8. Generate test predictions.
+9. Calculate test accuracy.
+
+## KNN Concept
+
+The algorithm identifies the nearest observations to a given data point and uses their class labels to determine the predicted class.
+
+### KNN Workflow Diagram
+
+```mermaid
+flowchart TD
+    A["📊 Training Dataset"]
+    B["🎯 Select Candidate K"]
+    C["🔍 Calculate Nearest Neighbors"]
+    D["🗳️ Determine Majority Class"]
+    E["🤖 Train KNN Classifier"]
+    F["📈 Generate Predictions"]
+    G["📏 Calculate Accuracy"]
+
+    A --> B
+    B --> C
+    C --> D
+    D --> E
+    E --> F
+    F --> G
+```
+
+---
+
+# 🔄 Cross-Validation and Optimal K
+
+One of the important components of this project is the investigation of different K values using 10-fold cross-validation.
+
+Cross-validation helps assess the performance of candidate neighborhood sizes across multiple data partitions.
+
+## 10-Fold Cross-Validation
+
+The training data is divided into ten folds.
+
+For each iteration:
+
+- Nine folds are used for training.
+- One fold is used for validation.
+- The process repeats until each fold has been used for validation.
+
+The resulting scores are used to calculate mean cross-validation accuracy.
+
+## Optimal K Selection
+
+The project investigates different K values and calculates their misclassification errors.
+
+The optimal K is selected based on the minimum misclassification error.
+
+### Selection Process
+
+```mermaid
+flowchart TD
+    A["🔵 KNN Training Data"]
+    B["🔢 Define Candidate K Values"]
+    C["🔄 Apply 10-Fold Cross-Validation"]
+    D["📊 Calculate Mean CV Accuracy"]
+    E["📉 Calculate Misclassification Error"]
+    F["🎯 Select Minimum Error K"]
+    G["🤖 Train Final KNN Model"]
+
+    A --> B
+    B --> C
+    C --> D
+    D --> E
+    E --> F
+    F --> G
+```
+
+## Misclassification Error
+
+The project visualizes the relationship between neighborhood size and misclassification error.
+
+```text
+Misclassification Error
+
+       |
+       |
+       |       Candidate K Values
+       |
+       |
+       +---------------------------->
+                 K
+```
+
+The notebook generates a visualization of:
 
 **Number of Neighbors (K) vs. Misclassification Error**
 
-**This helps examine how different neighborhood sizes influence KNN classification performance.**
+The minimum-error K is selected as the optimal neighborhood size.
 
 ---
 
-### 🟠 2. Support Vector Machine (SVM)
+# 🟠 Support Vector Machine (SVM)
 
-**Support Vector Machine is a supervised learning algorithm used for classification tasks.**
+Support Vector Machine is a supervised learning algorithm that identifies a decision boundary for separating different classes.
 
-**The project implements SVM using Scikit-learn's `SVC` classifier.**
+The project implements an SVM classifier using Scikit-learn's `SVC`.
 
-#### Implementation Workflow
+## SVM Workflow
 
 1. Initialize the SVM classifier.
-2. Fit the model using training data.
+2. Fit the model using the training dataset.
 3. Generate predictions on the test dataset.
 4. Calculate classification accuracy.
-5. Compare its evaluation with the KNN model.
 
-**The SVM implementation provides a second machine learning approach for the diabetes classification task.**
+### SVM Architecture
+
+```mermaid
+flowchart TD
+    A["📊 Training Dataset"]
+    B["🟠 Initialize SVC"]
+    C["🧠 Fit SVM Model"]
+    D["📈 Test Dataset"]
+    E["🔍 Generate Predictions"]
+    F["📏 Calculate Accuracy"]
+
+    A --> B
+    B --> C
+    C --> E
+    D --> E
+    E --> F
+```
+
+## KNN vs. SVM
+
+| Comparison | KNN | SVM |
+|---|---|---|
+| Algorithm | Nearest Neighbor | Support Vector Machine |
+| Classification | Yes | Yes |
+| Main Concept | Neighbor Similarity | Decision Boundary |
+| Hyperparameter Investigation | K Values | SVC Configuration |
+| Cross-Validation | 10-Fold K Selection | Not documented |
+| Evaluation | Test Accuracy | Test Accuracy |
 
 ---
 
-## 📏 Model Evaluation
+# 📏 Model Evaluation
 
-**Model evaluation is used to assess the classification performance of the implemented algorithms.**
+Model evaluation is performed to examine the classification performance of the implemented algorithms.
 
-### Primary Evaluation Metric
+## Primary Evaluation Metric: Accuracy
 
-**Accuracy**
+Accuracy measures the proportion of correctly classified observations.
 
-**Accuracy measures the proportion of correctly classified observations.**
+### Mathematical Formula
 
 \[
 Accuracy = \frac{Correct\ Predictions}{Total\ Predictions}
 \]
 
-### Model Comparison
+In percentage form:
+
+\[
+Accuracy(\%) = \frac{TP+TN}{TP+TN+FP+FN}\times100
+\]
+
+Where:
+
+- TP = True Positives
+- TN = True Negatives
+- FP = False Positives
+- FN = False Negatives
+
+## Evaluation Components
+
+| Evaluation | Purpose |
+|---|---|
+| KNN Test Accuracy | Measures KNN classification accuracy |
+| SVM Test Accuracy | Measures SVM classification accuracy |
+| Cross-Validation Accuracy | Evaluates candidate K values |
+| Misclassification Error | Supports optimal K selection |
+
+## Model Evaluation Workflow
+
+```mermaid
+flowchart TD
+    A["🤖 Trained Models"]
+    B["📈 Test Predictions"]
+    C["🎯 Compare Predictions with Actual Labels"]
+    D["📏 Calculate Accuracy"]
+    E["📊 Compare KNN and SVM"]
+
+    A --> B
+    B --> C
+    C --> D
+    D --> E
+```
+
+---
+
+# 📈 Results and Comparison
+
+The notebook evaluates KNN and SVM using classification accuracy.
+
+For KNN, the notebook additionally evaluates candidate K values through 10-fold cross-validation and analyzes misclassification error.
+
+### Model Evaluation Summary
 
 | Model | Evaluation Method |
 |---|---|
 | 🔵 KNN | Test Accuracy |
 | 🟠 SVM | Test Accuracy |
 
-**For KNN, the notebook additionally investigates:**
+### KNN Selection Summary
 
-- 10-fold cross-validation accuracy.
-- Misclassification error.
-- Optimal neighborhood size.
+| Analysis | Method |
+|---|---|
+| Candidate Neighborhood Sizes | Multiple K Values |
+| Validation | 10-Fold Cross-Validation |
+| Performance Measure | Mean CV Accuracy |
+| Error Measure | Misclassification Error |
+| Selection Strategy | Minimum Misclassification Error |
 
-### Future Evaluation Metrics
-
-**The following metrics can be incorporated to provide a more comprehensive assessment:**
-
-- Precision
-- Recall
-- F1-score
-- Confusion Matrix
-- ROC-AUC
-- Specificity
-- Sensitivity
-
-**These are suggested future improvements and should not be interpreted as metrics already implemented in the current notebook.**
+**Note:** This README does not insert estimated or fabricated accuracy percentages. Use the actual notebook outputs when reporting numerical model performance.
 
 ---
 
-## 🛠️ Technology Stack
+# 🛠️ Technology Stack
 
-| Category | Technology |
-|---|---|
-| Programming Language | Python |
-| Development Environment | Jupyter Notebook |
-| Data Analysis | Pandas |
-| Numerical Computing | NumPy |
-| Data Visualization | Matplotlib |
-| Machine Learning | Scikit-learn |
-| Classification Algorithm | K-Nearest Neighbors |
-| Classification Algorithm | Support Vector Machine |
-| Validation Technique | 10-Fold Cross-Validation |
-| Dataset Format | CSV |
-| Version Control | Git and GitHub |
+The project uses Python-based libraries and tools for data analysis, visualization, and machine learning.
 
-### Technology Badges
+## Programming Language
+
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
+</p>
+
+Python is used for data preprocessing, analysis, visualization, and model implementation.
+
+## Data Analysis
+
+<p>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white">
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white">
+</p>
+
+- Pandas: Data manipulation and analysis.
+- NumPy: Numerical operations.
+
+## Data Visualization
+
+<p>
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white">
+</p>
+
+- Matplotlib: Data visualization and feature distributions.
+
+## Machine Learning
+
+<p>
+<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white">
+</p>
+
+- K-Nearest Neighbors.
+- Support Vector Machine.
+- Cross-validation.
+- Classification accuracy.
+
+## Development Environment
+
+<p>
+<img src="https://img.shields.io/badge/Jupyter-Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white">
+<img src="https://img.shields.io/badge/Git-Version%20Control-F05032?style=for-the-badge&logo=git&logoColor=white">
+<img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white">
+</p>
+
+---
+
+# 📊 Project Dashboard
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+| Component | Implementation |
+|---|---|
+| 🩺 Research Domain | Healthcare Data |
+| 📊 Dataset | Pima Indians Diabetes |
+| 🔢 Predictor Variables | 8 |
+| 🎯 Target Variable | Outcome |
+| 🧹 Data Preparation | Preprocessing |
+| 📈 Data Exploration | EDA |
+| 🤖 Classification Models | 2 |
+| 🔵 First Model | KNN |
+| 🟠 Second Model | SVM |
+| 🔄 Cross-Validation | 10-Fold |
+| 🎯 K Selection | Minimum Error |
+| 📏 Evaluation | Accuracy |
 
 </div>
 
 ---
 
-## 📂 Repository Structure
+# ⚙️ Installation
 
-```text
-Diabetes-Data-Analysis-and-Classification/
-│
-├── 📓 Diabetes Data Analysis.ipynb
-│   └── Data preprocessing, EDA, KNN, cross-validation,
-│       optimal K selection, SVM, and model evaluation
-│
-├── 📊 diabetes.csv
-│   └── Dataset used for diabetes analysis and classification
-│
-└── 📄 README.md
-    └── Project documentation
-```
+Follow these steps to install and run the project on your local machine.
 
----
-
-## ⚙️ Installation and Setup
-
-### Prerequisites
-
-**Make sure you have installed:**
-
-- Python 3.x
-- Jupyter Notebook
-- pip package manager
-
-### Step 1 — Clone the Repository
+## 1. Clone the Repository
 
 ```bash
 git clone https://github.com/shahidazam2020-oss/Diabetes-Data-Analysis-and-Classification.git
 ```
 
-### Step 2 — Navigate to the Project Directory
+## 2. Navigate to the Project Directory
 
 ```bash
 cd Diabetes-Data-Analysis-and-Classification
 ```
 
-### Step 3 — Install Dependencies
+## 3. Create a Virtual Environment
+
+### Windows
+
+```bash
+python -m venv venv
+```
+
+Activate the environment:
+
+```bash
+venv\Scripts\activate
+```
+
+### Linux / macOS
+
+```bash
+python3 -m venv venv
+```
+
+Activate the environment:
+
+```bash
+source venv/bin/activate
+```
+
+## 4. Upgrade pip
+
+```bash
+python -m pip install --upgrade pip
+```
+
+## 5. Install Required Libraries
 
 ```bash
 pip install numpy pandas matplotlib scikit-learn jupyter
 ```
 
-### Step 4 — Launch Jupyter Notebook
+---
+
+# 🚀 Getting Started
+
+After installing the dependencies, launch Jupyter Notebook.
 
 ```bash
 jupyter notebook
 ```
 
-### Step 5 — Open the Notebook
-
-Open:
+Open the notebook:
 
 ```text
 Diabetes Data Analysis.ipynb
 ```
 
-Run the notebook cells sequentially.
+Run the notebook cells sequentially to reproduce the analysis and classification workflow.
 
 ---
 
-## ▶️ Execution Guide
+# 📖 Running the Notebook
 
-**Follow these steps to reproduce the project workflow:**
+The project is organized into a single Jupyter Notebook.
 
-1. Clone or download the repository.
-2. Install the required Python libraries.
-3. Launch Jupyter Notebook.
-4. Open `Diabetes Data Analysis.ipynb`.
-5. Ensure `diabetes.csv` is accessible from the notebook's working directory.
-6. Execute the notebook cells sequentially.
-7. Review the data analysis and visualizations.
-8. Examine the KNN cross-validation results and optimal K selection.
-9. Review the SVM classification results.
-10. Compare the reported model accuracy.
+### Execution Steps
 
----
+1. Open Jupyter Notebook.
+2. Navigate to the cloned repository.
+3. Open `Diabetes Data Analysis.ipynb`.
+4. Ensure `diabetes.csv` is accessible from the notebook's working directory.
+5. Execute the cells sequentially.
+6. Review preprocessing outputs.
+7. Explore data visualizations.
+8. Review KNN cross-validation.
+9. Examine optimal K selection.
+10. Review SVM classification.
+11. Compare model accuracy.
 
-## ⚠️ Limitations and Future Improvements
+### Required Python Libraries
 
-**The current implementation provides a practical introduction to diabetes classification. However, several improvements could make the project more robust and research-oriented.**
-
-### Current Scope
-
-- Initial data preprocessing.
-- Exploratory data analysis.
-- KNN classification.
-- KNN hyperparameter investigation.
-- 10-fold cross-validation.
-- SVM classification.
-- Accuracy-based evaluation.
-
-### Recommended Improvements
-
-| Area | Suggested Improvement |
+| Library | Purpose |
 |---|---|
-| Data Cleaning | Investigate physiologically invalid zero values in relevant medical features. |
-| Feature Scaling | Apply StandardScaler or other suitable scaling techniques. |
-| Model Selection | Compare additional classification algorithms. |
-| Hyperparameter Tuning | Introduce GridSearchCV or RandomizedSearchCV. |
-| Evaluation | Include precision, recall, F1-score, and ROC-AUC. |
-| Visualization | Add confusion matrices and ROC curves. |
-| Class Imbalance | Investigate class distribution and suitable balancing techniques. |
-| Reproducibility | Add random seeds and a dependency file. |
-| Testing | Add automated tests for preprocessing and prediction workflows. |
-| Documentation | Explain the mathematical foundations of the implemented algorithms. |
-
-### 🚀 Development Roadmap
-
-- [ ] Add `requirements.txt`.
-- [ ] Improve dataset preprocessing.
-- [ ] Add feature scaling.
-- [ ] Introduce comprehensive evaluation metrics.
-- [ ] Add confusion matrix visualization.
-- [ ] Add ROC-AUC analysis.
-- [ ] Compare additional machine learning models.
-- [ ] Introduce hyperparameter optimization.
-- [ ] Organize project outputs and visualizations.
-- [ ] Add reproducibility documentation.
-- [ ] Add automated testing.
+| Pandas | Data analysis |
+| NumPy | Numerical computing |
+| Matplotlib | Visualization |
+| Scikit-learn | Machine learning |
+| Jupyter | Interactive notebook environment |
 
 ---
 
-## 🤝 Contributing
+# 📁 Repository Structure
 
-**Contributions and suggestions are welcome.**
+The repository contains the following files:
 
-**If you want to improve this project:**
+```text
+Diabetes-Data-Analysis-and-Classification/
+│
+├── 📓 Diabetes Data Analysis.ipynb
+│   └── Complete data analysis and machine learning workflow
+│
+├── 📊 diabetes.csv
+│   └── Pima Indians Diabetes dataset
+│
+└── 📄 README.md
+    └── Project documentation
+```
 
-1. Fork the repository.
-2. Create a new branch.
-3. Implement your changes.
-4. Test your implementation.
-5. Update the documentation.
-6. Submit a pull request.
+## File Descriptions
 
-### Contribution Guidelines
-
-- Write clean and readable Python code.
-- Use meaningful variable names.
-- Document important functions and operations.
-- Avoid committing unnecessary files.
-- Maintain reproducibility.
-- Explain changes clearly in pull requests.
-
----
-
-## 📚 Key Learning Outcomes
-
-**This project provides practical exposure to:**
-
-- Python programming for machine learning.
-- Healthcare-oriented data analysis.
-- Data cleaning and preprocessing.
-- Exploratory Data Analysis.
-- Statistical feature inspection.
-- Data visualization.
-- Supervised machine learning.
-- KNN classification.
-- SVM classification.
-- Cross-validation.
-- Hyperparameter investigation.
-- Classification performance evaluation.
+| File | Description |
+|---|---|
+| `Diabetes Data Analysis.ipynb` | Complete exploratory analysis and classification workflow |
+| `diabetes.csv` | Dataset used for the project |
+| `README.md` | Project documentation |
 
 ---
 
-## ⚠️ Disclaimer
+# 🧪 Reproducibility
 
-This repository is intended for **educational, research, and machine learning experimentation purposes only**.
+The project can be reproduced using the provided notebook and dataset.
 
-**The implemented models are not validated medical diagnostic systems. Their predictions should not be used to diagnose diabetes, make treatment decisions, or replace professional medical advice.**
+### Reproduction Checklist
+
+- Clone the repository.
+- Install the required Python libraries.
+- Open the Jupyter Notebook.
+- Ensure the dataset path is correct.
+- Execute notebook cells sequentially.
+- Review data preprocessing outputs.
+- Reproduce exploratory visualizations.
+- Execute KNN classification.
+- Review cross-validation and optimal K selection.
+- Execute SVM classification.
+- Compare the reported accuracy results.
+
+### Reproducibility Considerations
+
+For consistent results, keep the following factors in mind:
+
+- Use the same dataset.
+- Use compatible Python and library versions.
+- Maintain the same train-test split configuration.
+- Keep the same model settings.
+- Use the same cross-validation configuration.
+- Record random seeds where applicable.
 
 ---
 
-## 👨‍💻 About the Developer
+# 📚 Key Learning Outcomes
+
+This project demonstrates practical concepts in data science and machine learning.
+
+| Area | Learning Outcome |
+|---|---|
+| 🐍 Python | Applying Python to analytical tasks |
+| 📊 Pandas | Dataset manipulation |
+| 🔢 NumPy | Numerical operations |
+| 🧹 Data Cleaning | Preparing data for analysis |
+| 🔍 EDA | Exploring datasets |
+| 📈 Visualization | Understanding feature distributions |
+| 🧩 Feature Analysis | Identifying predictors and targets |
+| ✂️ Data Splitting | Training and testing datasets |
+| 🔵 KNN | Nearest-neighbor classification |
+| 🟠 SVM | Support vector classification |
+| 🔄 Cross-Validation | Evaluating candidate K values |
+| 🎯 Model Selection | Selecting an optimal neighborhood size |
+| 📏 Evaluation | Measuring classification accuracy |
+
+---
+
+# 🏥 Potential Applications
+
+The techniques demonstrated in this project are relevant to several healthcare and data science applications.
+
+- Healthcare data exploration.
+- Medical dataset classification.
+- Risk-factor analysis.
+- Predictive analytics research.
+- Machine learning education.
+- Supervised classification experiments.
+- Healthcare data visualization.
+- Comparative machine learning studies.
+
+**Important:** This project is an educational machine learning experiment. It is not a clinically validated diagnostic system and should not be used to make medical decisions.
+
+---
+
+# ⚠️ Limitations
+
+The following limitations should be considered when interpreting the project:
+
+- The analysis uses a specific diabetes dataset.
+- The findings may not generalize to other populations.
+- The project focuses on two classification algorithms.
+- Accuracy is the primary documented evaluation metric.
+- Accuracy alone may not adequately represent performance on imbalanced medical datasets.
+- The documented workflow does not establish clinical validity.
+- Model performance depends on preprocessing and configuration.
+- Additional external validation is required before any real-world clinical application.
+
+---
+
+# 🗺️ Future Improvements
+
+Several improvements could extend the project and provide a more comprehensive machine learning evaluation.
+
+| Improvement | Description |
+|---|---|
+| 📊 Advanced EDA | Add more detailed statistical visualizations |
+| 🧹 Advanced Preprocessing | Explore missing-value imputation and outlier handling |
+| ⚖️ Feature Scaling | Compare standardization and normalization |
+| 🎯 Feature Selection | Investigate feature importance and selection |
+| 🔵 KNN Optimization | Explore additional K values and distance metrics |
+| 🟠 SVM Optimization | Investigate different kernels and hyperparameters |
+| 🌳 Random Forest | Add ensemble classification |
+| 🚀 Gradient Boosting | Explore boosting algorithms |
+| 📏 Advanced Evaluation | Add precision, recall, F1-score, and ROC-AUC |
+| 📉 Confusion Matrix | Analyze classification errors |
+| 🔄 Stratified Cross-Validation | Improve class representation across folds |
+| ⚖️ Class Imbalance Handling | Explore suitable resampling techniques |
+| 📊 Model Comparison | Build a comprehensive performance dashboard |
+| 🌐 Deployment | Develop an interactive demonstration interface |
+
+---
+
+# 🤝 Contributing
+
+Contributions, suggestions, and improvements are welcome.
+
+You can contribute by:
+
+- Improving data preprocessing.
+- Adding exploratory visualizations.
+- Implementing additional classification algorithms.
+- Improving KNN optimization.
+- Exploring SVM hyperparameters.
+- Adding evaluation metrics.
+- Improving notebook documentation.
+- Reporting bugs.
+- Suggesting new features.
+
+## Contribution Workflow
+
+```mermaid
+flowchart TD
+    A["🍴 Fork Repository"]
+    B["🌿 Create Feature Branch"]
+    C["💻 Make Improvements"]
+    D["🧪 Test Changes"]
+    E["📝 Commit Changes"]
+    F["🚀 Push Branch"]
+    G["🔀 Submit Pull Request"]
+
+    A --> B
+    B --> C
+    C --> D
+    D --> E
+    E --> F
+    F --> G
+```
+
+### Example Git Commands
+
+```bash
+git checkout -b feature/new-analysis
+
+git add .
+
+git commit -m "Improve diabetes data analysis"
+
+git push origin feature/new-analysis
+```
+
+Then submit a pull request on GitHub.
+
+---
+
+# 📜 License
+
+Please refer to the repository for licensing information.
+
+If you intend to distribute this project as open-source software, include an appropriate `LICENSE` file and ensure that the dataset's usage terms are respected.
+
+---
+
+# 👨‍💻 About the Developer
 
 <div align="center">
+
+<img src="https://img.shields.io/badge/Developer-Shahid%20Azam-0072FF?style=for-the-badge&logo=github&logoColor=white">
 
 ### Shahid Azam
 
@@ -581,57 +1094,75 @@ Institute of Management Sciences, Peshawar, Pakistan
 
 </div>
 
-I am interested in developing practical solutions through Artificial Intelligence, Machine Learning, Deep Learning, Natural Language Processing, and research-oriented computing.
+I am interested in Artificial Intelligence, Machine Learning, Data Science, and developing practical technology solutions.
 
-### Areas of Interest
+My work focuses on applying computational techniques to real-world problems through research, experimentation, and software development.
+
+### Technical Interests
 
 - 🤖 Artificial Intelligence
-- 🧠 Machine Learning and Deep Learning
-- 🏥 Healthcare AI
-- 📊 Data Analysis and Visualization
-- 💻 Python Development
-- 🔬 Academic and Scientific Research
+- 🧠 Machine Learning
+- 📊 Data Analysis
+- 📈 Data Visualization
+- 🏥 Healthcare Machine Learning
+- 🔬 Deep Learning
+- 🐍 Python Development
+- 👁️ Computer Vision
+- 📚 Research and Academic Writing
 
 ---
 
-## 📬 Connect With Me
+# 📬 Connect With Me
+
 <div align="center">
-  
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/shahidazam2020-oss)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/shahid-azam-mughal-787b58235)
+<a href="https://github.com/shahidazam2020-oss">
+<img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github">
+</a>
 
-[![ResearchGate](https://img.shields.io/badge/ResearchGate-Follow-green?style=for-the-badge&logo=researchgate)](https://www.researchgate.net/profile/Shahid-Azam-5)
+<a href="https://www.linkedin.com/in/shahid-azam-mughal-787b58235">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin">
+</a>
 
-[![ORCID](https://img.shields.io/badge/ORCID-Connect-green?style=for-the-badge&logo=orcid)](https://orcid.org/0009-0001-6825-8863)
+<a href="https://www.researchgate.net/profile/Shahid-Azam-5">
+<img src="https://img.shields.io/badge/ResearchGate-Research-00CCBB?style=for-the-badge&logo=researchgate">
+</a>
+
+<a href="https://orcid.org/0009-0001-6825-8863">
+<img src="https://img.shields.io/badge/ORCID-0009--0001--6825--8863-A6CE39?style=for-the-badge&logo=orcid">
+</a>
+
+<a href="https://t.me/shahiduoch">
+<img src="https://img.shields.io/badge/Telegram-Contact-26A5E4?style=for-the-badge&logo=telegram">
+</a>
 
 </div>
 
 ---
 
-## ⭐ Support This Project
+# ⭐ Support This Project
 
-**If you find this repository useful for learning, academic work, or machine learning experimentation, consider supporting it.**
+If you find this project useful for learning data analysis and machine learning, consider supporting it.
 
 - ⭐ Star the repository.
 - 🍴 Fork the project.
-- 🐛 Report bugs or issues.
-- 💡 Suggest new features.
+- 🐛 Report issues.
+- 💡 Share suggestions.
 - 🤝 Contribute improvements.
-- 📢 Share it with other developers and researchers.
-
-**Your support encourages continuous learning, collaboration, and improvement.**
-
----
+- 📢 Share the project with other developers and students.
 
 <div align="center">
 
-### 🩺 From Healthcare Data to Machine Learning Insights
+### 📊 Data → 🔍 Analysis → 🤖 Machine Learning → 📈 Insights
 
-**Analyze • Visualize • Learn • Classify • Improve**
+**Transforming Healthcare Data into Knowledge Through Machine Learning**
 
-Developed with ❤️ by **Shahid Azam**
+<a href="https://github.com/shahidazam2020-oss/Diabetes-Data-Analysis-and-Classification">
+<img src="https://img.shields.io/badge/⭐%20Star%20This%20Repository-181717?style=for-the-badge&logo=github">
+</a>
 
-[⬆ Back to Top](#-diabetes-data-analysis--classification)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0072FF,100:00C6FF&height=120&section=footer" width="100%"/>
+
+**Developed with ❤️ by Shahid Azam**
 
 </div>
